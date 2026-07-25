@@ -59,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0455-assign-cookies) |
+## String
+|  |
+| ------- |
+| [0520-detect-capital](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0520-detect-capital) |
 <!---LeetCode Topics End-->
