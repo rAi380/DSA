@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0135-candy](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0135-candy) |
+| [0162-find-peak-element](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0162-find-peak-element) |
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0069-sqrtx) |
+| [0162-find-peak-element](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0162-find-peak-element) |
 | [0875-koko-eating-bananas](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
