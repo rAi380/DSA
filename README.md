@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0058-length-of-last-word) |
 | [0389-find-the-difference](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0389-find-the-difference) |
 | [0520-detect-capital](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0520-detect-capital) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
