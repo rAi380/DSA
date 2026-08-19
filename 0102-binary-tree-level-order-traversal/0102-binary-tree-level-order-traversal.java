@@ -15,29 +15,19 @@
  */
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>>  ans = new ArrayList<>();
-        Queue<TreeNode> q = new LinkedList<>();
+        List<List<Integer>> result = new ArrayList<>();
+        lot(root,0,result);
+        return result;
+    }
+    public static void lot(TreeNode root, int level, List<List<Integer>> ans){
         if(root==null){
-            return ans;
+            return;
         }
-        q.add(root);
-        while(!q.isEmpty()){
-            int s = q.size();
-            ArrayList<Integer> a = new ArrayList<>();
-            for(int i=1;i<=s;i++){
-                TreeNode n = q.poll();
-                a.add(n.val);
-                if(n.left!=null){
-                    q.add(n.left);
-                }
-                if(n.right!=null){
-                    q.add(n.right);
-                }
-                
-            }
-            
-            ans.add(a);
+        if(ans.size()==level){
+            ans.add(new ArrayList<>());
         }
-        return ans;
+        ans.get(level).add(root.val);
+        lot(root.left,level + 1,ans);
+        lot(root.right,level + 1,ans);
     }
 }
