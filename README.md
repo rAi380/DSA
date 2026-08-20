@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 ## Array
 |  |
 | ------- |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0058-length-of-last-word) |
+| [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 | [0389-find-the-difference](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0389-find-the-difference) |
 | [0520-detect-capital](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0520-detect-capital) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -192,4 +196,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0141-linked-list-cycle) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
