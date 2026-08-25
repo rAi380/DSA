@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3718-smallest-missing-multiple-of-k](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0141-linked-list-cycle) |
 | [0389-find-the-difference](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0389-find-the-difference) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [3718-smallest-missing-multiple-of-k](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3731-find-missing-elements) |
 ## Quicksort
 |  |
