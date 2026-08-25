@@ -1,14 +1,14 @@
+import java.util.*;
 class Solution {
     public int missingMultiple(int[] nums, int k) {
-        ArrayList<Integer> arr = new ArrayList<>();
-        for(int i=1;i<=nums.length+1;i++){
-            arr.add(k*i);
-        }
+        HashSet<Integer> hs = new HashSet<>();
         for(int i=0;i<nums.length;i++){
-            if(arr.contains(nums[i])){
-                arr.remove(Integer.valueOf(nums[i]));
-            }
+            hs.add(nums[i]);
         }
-        return arr.get(0);
+        int multiple = k;
+        while(hs.contains(multiple)){
+            multiple+=k;
+        }
+        return multiple;
     }
 }
