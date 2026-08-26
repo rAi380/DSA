@@ -14,15 +14,33 @@
  * }
  */
 class Solution {
+    static int target;
     public boolean hasPathSum(TreeNode root, int targetSum) {
+        // if(root==null){
+        //     return false;
+        // }
+        // int sum = 0;
+        // if(root.left==null && root.right==null){
+        //     return targetSum==root.val;
+        // }
+        
+        // return hasPathSum(root.left,targetSum-root.val) || hasPathSum(root.right,targetSum-root.val);
+        target = targetSum;
+        return helper(root,0);
+    }
+
+    public static boolean helper(TreeNode root, int sum){
         if(root==null){
             return false;
         }
-        int sum = 0;
+        sum+=root.val;
         if(root.left==null && root.right==null){
-            return targetSum==root.val;
+            return sum == target;
         }
-        
-        return hasPathSum(root.left,targetSum-root.val) || hasPathSum(root.right,targetSum-root.val);
+
+        boolean l = helper(root.left,sum);
+        boolean r = helper(root.right,sum);
+
+        return l || r;
     }
 }
