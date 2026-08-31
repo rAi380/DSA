@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0078-subsets) |
 | [0135-candy](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0135-candy) |
 | [0162-find-peak-element](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0162-find-peak-element) |
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0078-subsets) |
 | [0389-find-the-difference](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0389-find-the-difference) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Two Pointers
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
