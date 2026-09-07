@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0078-subsets) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0039-combination-sum) |
+| [0051-n-queens](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
@@ -319,4 +321,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
