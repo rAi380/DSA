@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0051-n-queens) |
+| [0077-combinations](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
