@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0069-sqrtx) |
+| [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Binary Lifting
 |  |
@@ -342,4 +345,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3483-unique-3-digit-even-numbers) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
