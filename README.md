@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [1137-n-th-tribonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -349,4 +351,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
