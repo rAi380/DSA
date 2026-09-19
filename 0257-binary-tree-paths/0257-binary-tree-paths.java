@@ -1,38 +1,43 @@
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
 class Solution {
     public List<String> binaryTreePaths(TreeNode root) {
-
         List<String> path = new ArrayList<>();
-        StringBuilder sb = new StringBuilder();
-
-        if (root == null) {
-            return path;
-        }
-
-        findPaths(root, sb, path);
-
+        StringBuilder sb = new StringBuilder("");
+        solve(root,path,sb);
         return path;
     }
-
-    void findPaths(TreeNode root, StringBuilder sb, List<String> path) {
-
-        if (root == null) {
+    public static void solve(TreeNode root, List<String> path, StringBuilder sb){
+        if(root==null){
             return;
         }
-
         int len = sb.length();
-
-        sb.append(root.val);
-
-        if (root.left == null && root.right == null) {
-            path.add(sb.toString());
-        } else {
-
+        if(sb.length()!=0){
             sb.append("->");
-
-            findPaths(root.left, sb, path);
-            findPaths(root.right, sb, path);
         }
-
+        
+        sb.append(root.val);
+        if(root.left==null && root.right==null){
+            path.add(sb.toString());
+        }else{
+            solve(root.left,path,sb);
+            solve(root.right,path,sb);
+        }
         sb.setLength(len);
+        
+
     }
 }
