@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0547-number-of-provinces) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0135-candy) |
 | [0162-find-peak-element](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0162-find-peak-element) |
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0377-combination-sum-iv) |
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0455-assign-cookies) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0279-perfect-squares](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0377-combination-sum-iv) |
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
@@ -372,8 +375,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
