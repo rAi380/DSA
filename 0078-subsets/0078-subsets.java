@@ -1,20 +1,19 @@
-import java.util.*;
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
-        List<List<Integer>> res = new ArrayList<>();
+        List<List<Integer>> ans = new ArrayList<>();
         List<Integer> arr = new ArrayList<>();
-        findSubset(res,nums,0,arr);
-        return res;
+        solve(ans,arr,nums,0);
+        return ans;
     }
-
-    public static void findSubset(List<List<Integer>> res,int nums[],int idx,List<Integer> arr){
+    public static void solve(List<List<Integer>> ans,List<Integer> arr,int nums[],int idx){
         if(idx==nums.length){
-            res.add(new ArrayList<>(arr));
+            ans.add(new ArrayList<>(arr));
             return;
         }
         arr.add(nums[idx]);
-        findSubset(res,nums,idx+1,arr);
-        arr.remove(arr.size() - 1);
-        findSubset(res,nums,idx+1,arr);
+        solve(ans,arr,nums,idx+1);
+        arr.remove(arr.size()-1);
+        solve(ans,arr,nums,idx+1);
+
     }
 }
