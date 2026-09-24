@@ -1,18 +1,17 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
-        int high = Integer.MIN_VALUE;
-        int low = 1;
+        int max = Integer.MIN_VALUE;
         for(int i=0;i<piles.length;i++){
-            high = Math.max(high,piles[i]);
+            max = Math.max(max,piles[i]);
         }
-        int ans = high;
-        while(low<high){
+        int ans = max;
+        int low = 1;
+        int high = max;
+        while(low < high){
             int mid = (low + high)/2;
             int sum = 0;
-            int k = 0;
-            while(k<piles.length){
-                sum += (piles[k] + mid - 1) / mid;
-                k++;
+            for(int i=0;i<piles.length;i++){
+                sum+=(piles[i] + mid - 1)/mid;
             }
             if(sum<=h){
                 ans = mid;
