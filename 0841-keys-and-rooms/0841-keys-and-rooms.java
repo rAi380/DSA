@@ -1,26 +1,30 @@
 class Solution {
-    public static void bfs(List<List<Integer>> rooms, boolean[] visited, int s){
+    public static void bfs(List<List<Integer>> rooms,boolean visited[]){
         Queue<Integer> q = new LinkedList<>();
-        visited[s] = true;
-        q.add(s);
+        visited[0] = true;
+        q.add(0);
         while(!q.isEmpty()){
             int node = q.poll();
-            for(int neighbor : rooms.get(node)){
-                if(!visited[neighbor]){
-                    visited[neighbor] = true;
-                    q.add(neighbor);
+            for(int nbr : rooms.get(node)){
+                if(!visited[nbr]){
+                    visited[nbr] = true;
+                    q.add(nbr);
                 }
             }
         }
     }
     public boolean canVisitAllRooms(List<List<Integer>> rooms) {
         boolean visited[] = new boolean[rooms.size()];
-        bfs(rooms,visited,0);
+        bfs(rooms,visited);
+        int l = 0;
         for(int i=0;i<visited.length;i++){
-            if(visited[i]==false){
-                return false;
+            if(visited[i]==true){
+                l++;
             }
         }
-        return true;
+        if(l==rooms.size()){
+            return true;
+        }
+        return false;
     }
 }
