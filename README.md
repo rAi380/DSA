@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0841-keys-and-rooms) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0841-keys-and-rooms) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0739-daily-temperatures) |
@@ -292,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0130-surrounded-regions](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
@@ -348,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
