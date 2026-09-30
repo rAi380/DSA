@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0316-remove-duplicate-letters) |
 | [0389-find-the-difference](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0389-find-the-difference) |
 | [0520-detect-capital](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0520-detect-capital) |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Dynamic Programming
 |  |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0316-remove-duplicate-letters) |
 | [0735-asteroid-collision](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0739-daily-temperatures) |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -395,4 +397,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0062-unique-paths) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 <!---LeetCode Topics End-->
