@@ -1,18 +1,26 @@
 class Solution {
-    public static int dfs(int grid[][],boolean visited[][],int delRow[],int delCol[],int r, int c){
-        visited[r][c] = true;
+    public static int bfs(int grid[][],boolean visited[][],int delRow[],int delCol[],int r, int c){
         int n = grid.length;
         int m = grid[0].length;
-        int count = 1;
-        for(int i=0;i<4;i++){
-            int newRow = r + delRow[i];
-            int newCol = c + delCol[i];
-            if(newRow>=0 && newRow<n && newCol>=0 && newCol<m && visited[newRow][newCol]==false && grid[newRow][newCol]==1){
-                count = count + dfs(grid,visited,delRow,delCol,newRow,newCol);
+        Queue<Pair> q = new LinkedList<>();
+        visited[r][c] = true;
+        q.add(new Pair(r,c));
+        int size = 1;
+        while(!q.isEmpty()){
+            Pair node = q.poll();
+            int row = node.row;
+            int col = node.col;
+            for(int i=0;i<4;i++){
+                int newRow = row + delRow[i];
+                int newCol = col + delCol[i];
+                if(newRow>=0 && newRow<n && newCol>=0 && newCol<m && grid[newRow][newCol]==1 && !visited[newRow][newCol]){
+                    visited[newRow][newCol] = true;
+                    q.add(new Pair(newRow,newCol));
+                    size++;
+                }
             }
         }
-        return count;
-
+        return size;
     }
     public int maxAreaOfIsland(int[][] grid) {
         int n = grid.length;
@@ -20,16 +28,22 @@ class Solution {
         boolean visited[][] = new boolean[n][m];
         int delRow[] = {-1,0,1,0};
         int delCol[] = {0,1,0,-1};
-        int maxArea = 0;
+        int max = 0;
         for(int i=0;i<n;i++){
             for(int j=0;j<m;j++){
-                if(!visited[i][j] && grid[i][j]==1){
-                    int area = dfs(grid,visited,delRow,delCol,i,j);
-                    maxArea = Math.max(maxArea,area);
+                if(grid[i][j]==1 && !visited[i][j]){
+                    max = Math.max(max,bfs(grid,visited,delRow,delCol,i,j));   
                 }
             }
         }
-        return maxArea;
-
+        return max;
+    }
+}
+class Pair{
+    int row;
+    int col;
+    public Pair(int row, int col){
+        this.row = row;
+        this.col = col;
     }
 }
