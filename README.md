@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Recursion
 |  |
 | ------- |
