@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0058-length-of-last-word) |
+| [0115-distinct-subsequences](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0115-distinct-subsequences) |
 | [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
 | [0316-remove-duplicate-letters](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0316-remove-duplicate-letters) |
 | [0389-find-the-difference](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0389-find-the-difference) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0063-unique-paths-ii) |
+| [0115-distinct-subsequences](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0198-house-robber) |
 | [0279-perfect-squares](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
