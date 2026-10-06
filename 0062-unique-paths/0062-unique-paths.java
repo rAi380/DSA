@@ -1,24 +1,23 @@
-import java.util.*;
 class Solution {
-    public int uniquePaths(int m, int n) {
-        int dp[][] = new int[m][n];
-        for(int i=0;i<m;i++){
-            Arrays.fill(dp[i],-1);
-        }
-        return solve(m,n,0,0,dp);
-    }
-    public static int solve(int m,int n,int i,int j,int dp[][]){
-        if(i==m-1 && j==n-1){
+    public static int solve(int row,int col,int n, int m,int dp[][]){
+        if(row==n-1 && col==m-1){
             return 1;
         }
-        if(i>m-1 || j>n-1){
+        if(row>=n || col>=m){
             return 0;
         }
-        if(dp[i][j]!=-1){
-            return dp[i][j];
+        if(dp[row][col]!=-1){
+            return dp[row][col];
         }
-        int down = solve(m,n,i+1,j,dp);
-        int right = solve(m,n,i,j+1,dp);
-        return dp[i][j] = down + right;
+        int down = solve(row+1,col,n,m,dp);
+        int right = solve(row,col+1,n,m,dp);
+        return dp[row][col] = down + right;
+    }
+    public int uniquePaths(int m, int n) {
+        int dp[][] = new int[n][m];
+        for(int i=0;i<n;i++){
+            Arrays.fill(dp[i],-1);
+        } 
+        return solve(0,0,n,m,dp);
     }
 }
