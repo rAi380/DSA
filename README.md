@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1219-path-with-maximum-gold](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1219-path-with-maximum-gold) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1219-path-with-maximum-gold](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1219-path-with-maximum-gold) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Recursion
 |  |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0257-binary-tree-paths) |
+| [1219-path-with-maximum-gold](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1219-path-with-maximum-gold) |
 ## Binary Search Tree
 |  |
 | ------- |
