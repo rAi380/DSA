@@ -1,17 +1,16 @@
 class Solution {
-    public static void solve(List<List<Integer>> ans,List<Integer> arr,int k, int start,int t){
+    public static void solve(List<List<Integer>> ans,List<Integer> arr,int k, int digit,int t){
         if(arr.size()==k && t==0){
             ans.add(new ArrayList<>(arr));
             return;
         }
-        for(int i=start;i<=9;i++){
-            if(i>t){
-                break;
-            }
-            arr.add(i);
-            solve(ans,arr,k,i+1,t-i);
-            arr.remove(arr.size()-1);
+        if(digit>9 || t<0){
+            return;
         }
+        arr.add(digit);
+        solve(ans,arr,k,digit+1,t-digit);
+        arr.remove(arr.size()-1);
+        solve(ans,arr,k,digit+1,t);
     }
     public List<List<Integer>> combinationSum3(int k, int n) {
         List<List<Integer>> ans = new ArrayList<>();
