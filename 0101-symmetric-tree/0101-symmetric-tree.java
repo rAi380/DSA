@@ -14,7 +14,13 @@
  * }
  */
 class Solution {
-    public static boolean isSame(TreeNode p , TreeNode q){
+    public boolean isSymmetric(TreeNode root) {
+        if(root==null){
+            return true;
+        }
+        return isSame(root.left,root.right);
+    }
+    public static boolean isSame(TreeNode p, TreeNode q){
         if(p==null && q==null){
             return true;
         }
@@ -25,8 +31,5 @@ class Solution {
             return false;
         }
         return isSame(p.left,q.right) && isSame(p.right,q.left);
-    }
-    public boolean isSymmetric(TreeNode root) {
-        return isSame(root.left,root.right);
     }
 }
