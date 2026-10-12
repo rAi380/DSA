@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1302-deepest-leaves-sum) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1302-deepest-leaves-sum) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1302-deepest-leaves-sum) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -129,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1302-deepest-leaves-sum) |
 ## Array
 |  |
 | ------- |
