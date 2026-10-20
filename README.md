@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0886-possible-bipartition) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0886-possible-bipartition) |
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Counting Sort
 |  |
@@ -420,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0886-possible-bipartition) |
@@ -474,4 +478,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1143-longest-common-subsequence) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
