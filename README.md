@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1302-deepest-leaves-sum) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1302-deepest-leaves-sum) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1219-path-with-maximum-gold](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1219-path-with-maximum-gold) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0162-find-peak-element) |
 | [0875-koko-eating-bananas](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
@@ -289,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 ## Counting Sort
 |  |
 | ------- |
@@ -354,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1219-path-with-maximum-gold](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1219-path-with-maximum-gold) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Recursion
 |  |
@@ -417,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -486,4 +493,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0743-network-delay-time) |
+| [1631-path-with-minimum-effort](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
