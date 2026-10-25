@@ -1,24 +1,42 @@
 class Solution {
-    public static void dfs(int row, int col, int ans[][], int image[][], int newColor, int delRow[], int delCol[], int iniColor){
-        ans[row][col] = newColor;
+    public int[][] floodFill(int[][] image, int sr, int sc, int color) {
         int n = image.length;
         int m = image[0].length;
-        for(int i=0;i<4;i++){
-            int nrow = row + delRow[i];
-            int ncol = col + delCol[i];
-            if(nrow>=0 && nrow<n && ncol>=0 && ncol<m && image[nrow][ncol] == iniColor && ans[nrow][ncol]!=newColor){
-                dfs(nrow,ncol,ans,image,newColor, delRow, delCol, iniColor);
-            }
+        int og = image[sr][sc];
+        if(og==color){
+            return image;
         }
+        Queue<Pair> q = new LinkedList<>();
+        q.add(new Pair(sr,sc));
+        image[sr][sc] = color;
+        int delRow[] = {-1,0,1,0};
+        int delCol[] = {0,1,0,-1};
+        while(!q.isEmpty()){
+            int size = q.size();
+            for(int k=0;k<size;k++){
+                Pair curr = q.poll();
+                int row = curr.row;
+                int col = curr.col;
+                for(int i=0;i<4;i++){
+                    int newRow = row + delRow[i];
+                    int newCol = col + delCol[i];
+                    if(newRow>=0 && newRow<n && newCol>=0 && newCol<m && image[newRow][newCol]==og){
+                        image[newRow][newCol] = color;
+                        q.add(new Pair(newRow,newCol));
+                    }
+                }
+            }
+
+        }
+        return image;
+
     }
-    public int[][] floodFill(int[][] image, int sr, int sc, int newColor) {
-        int iniColor = image[sr][sc];
-        int ans[][] = image;
-        int delRow[] = {-1,0,+1,0};
-        int delCol[] = {0,+1,0,-1};
-        dfs(sr,sc,ans,image,newColor,delRow,delCol,iniColor);
-        return ans;
-
-
+}
+class Pair{
+    int row;
+    int col;
+    public Pair(int row,int col){
+        this.row = row;
+        this.col = col;
     }
 }
