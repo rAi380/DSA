@@ -1,51 +1,40 @@
 class Solution {
-    public static int bfs(int grid[][],boolean visited[][],int delRow[],int delCol[],int r,int c){
-        int n = grid.length;
-        int m = grid[0].length;
-        if (grid[0][0] == 1 || grid[n-1][m-1] == 1) {
-            return -1;
-        }
-        Queue<Pair> q = new LinkedList<>();
-        visited[r][c] = true;
-        q.add(new Pair(r,c));
-        int count = 1;
-        while(!q.isEmpty()){
-            int size = q.size();
-            for(int k=0;k<size;k++){
-                Pair node = q.poll();
-                int row = node.row;
-                int col = node.col;
-                if(row==n-1 && col==m-1){
-                    return count;
-                }
-                for(int i=0;i<8;i++){
-                    int newRow = row + delRow[i];
-                    int newCol = col + delCol[i];
-                    if(newRow>=0 && newRow<n && newCol>=0 && newCol<m && !visited[newRow][newCol] && grid[newRow][newCol]==0){
-                    visited[newRow][newCol] = true;
-                    q.add(new Pair(newRow,newCol));
-
-                }
-            }
-               
-            }
-             count++;
-        }
-        return -1;
-    }
     public int shortestPathBinaryMatrix(int[][] grid) {
         int n = grid.length;
-        int m = grid[0].length;
-        boolean visited[][] = new boolean[n][m];
+        Queue<Pair> q = new LinkedList<>();
+        if(grid[0][0]==1 || grid[n-1][n-1]==1){
+            return -1;
+        }
+        q.add(new Pair(1,0,0));
+        grid[0][0] = 1;
         int delRow[] = {-1, -1, -1, 0, 0, 1, 1, 1};
-        int delCol[] = {-1,  0,  1,-1, 1,-1, 0, 1};
-        return bfs(grid,visited,delRow,delCol,0,0);
+        int delCol[] = {-1, 0, 1, -1, 1, -1, 0, 1};
+        while(!q.isEmpty()){
+            Pair curr = q.poll();
+            int distance = curr.distance;
+            int row = curr.row;
+            int col = curr.col;
+            if(row==n-1 && col==n-1){
+                return distance;
+            }
+            for(int i=0;i<8;i++){
+                int newRow = row + delRow[i];
+                int newCol = col + delCol[i];
+                if(newRow>=0 && newRow<n && newCol>=0 && newCol<n && grid[newRow][newCol]==0){
+                    grid[newRow][newCol] = 1;
+                    q.add(new Pair(distance+1,newRow,newCol));
+                }
+            }
+        }
+        return -1;
     }
 }
 class Pair{
     int row;
     int col;
-    public Pair(int row,int col){
+    int distance;
+    public Pair(int distance,int row,int col){
+        this.distance = distance;
         this.row = row;
         this.col = col;
     }
