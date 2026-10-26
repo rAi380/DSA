@@ -13,8 +13,8 @@ class Solution {
             return root;
         }
         TreeNode l = lowestCommonAncestor(root.left,p,q);
-        TreeNode r = lowestCommonAncestor(root.right,p,q);
-        if(r!=null && l!=null){
+        TreeNode r= lowestCommonAncestor(root.right,p,q);
+        if(l!=null && r!=null){
             return root;
         }else if(l!=null){
             return l;
