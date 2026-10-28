@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0079-word-search) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0062-unique-paths) |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0077-combinations) |
@@ -489,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0022-generate-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
