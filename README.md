@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
+| [0213-house-robber-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0216-combination-sum-iii) |
 | [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0377-combination-sum-iv) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0115-distinct-subsequences) |
 | [0174-dungeon-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0213-house-robber-ii) |
 | [0279-perfect-squares](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0377-combination-sum-iv) |
