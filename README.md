@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0377-combination-sum-iv) |
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0455-assign-cookies) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0491-non-decreasing-subsequences](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0389-find-the-difference) |
 | [0435-non-overlapping-intervals](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0455-assign-cookies) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0070-climbing-stairs) |
 | [0279-perfect-squares](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0279-perfect-squares) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1137-n-th-tribonacci-number) |
