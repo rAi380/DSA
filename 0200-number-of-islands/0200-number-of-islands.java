@@ -1,58 +1,47 @@
 class Solution {
-    public static void bfs(int row, int col, int[][] visited,char[][] grid){
-        int n = grid.length;
-        int m = grid[0].length;
+    public static void bfs(char grid[][],int delRow[],int delCol[],boolean visited[][],int s,int d){
+        int m = grid.length;
+        int n = grid[0].length;
         Queue<Pair> q = new LinkedList<>();
-        visited[row][col] = 1;
-        q.add(new Pair(row,col));
+        q.add(new Pair(s,d));
+        visited[s][d] = true;
         while(!q.isEmpty()){
-            int r = q.peek().first;
-            int c = q.peek().second;
-            q.poll();
-            if(r-1 >=0 && grid[r-1][c]=='1' && visited[r-1][c]==0){
-                visited[r-1][c] = 1;
-                q.add(new Pair(r-1,c));
-            }
-
-            if(r+1 < n && grid[r+1][c]=='1' && visited[r+1][c]==0){
-                visited[r+1][c] = 1;
-                q.add(new Pair(r+1,c));
-            }
-
-            if(c-1 >=0 && grid[r][c-1]=='1' && visited[r][c-1]==0){
-                visited[r][c-1] = 1;
-                q.add(new Pair(r,c-1));
-            }
-            if(c+1 < m && grid[r][c+1]=='1' && visited[r][c+1]==0){
-                visited[r][c+1]=1;
-                q.add(new Pair(r,c+1));
+            Pair curr = q.poll();
+            int row = curr.row;
+            int col = curr.col;
+            for(int i=0;i<4;i++){
+                int newRow = row + delRow[i];
+                int newCol = col + delCol[i];
+                if(newRow>=0 && newRow<m && newCol>=0 && newCol<n && !visited[newRow][newCol] && grid[newRow][newCol]=='1'){
+                    visited[newRow][newCol] = true;
+                    q.add(new Pair(newRow,newCol));
+                }
             }
         }
     }
     public int numIslands(char[][] grid) {
-        int n = grid.length;
-        int m = grid[0].length;
-
-        int visited[][] = new int[grid.length][grid[0].length];
-
+        int m = grid.length;
+        int n = grid[0].length;
+        int delRow[] = {-1,0,1,0};
+        int delCol[] = {0,1,0,-1};
+        boolean visited[][] = new boolean[m][n];
         int count = 0;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                if(grid[i][j]=='1' && visited[i][j]==0){
+        for(int i=0;i<m;i++){
+            for(int j=0;j<n;j++){
+                if(grid[i][j]=='1' && !visited[i][j]){
                     count++;
-                    bfs(i,j,visited,grid);
+                    bfs(grid,delRow,delCol,visited,i,j);
                 }
             }
         }
         return count;
     }
 }
-
 class Pair{
-    int first;
-    int second;
-    Pair(int first, int second){
-        this.first = first;
-        this.second = second;
+    int row;
+    int col;
+    public Pair(int row,int col){
+        this.row = row;
+        this.col = col;
     }
 }
