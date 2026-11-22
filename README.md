@@ -299,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1143-longest-common-subsequence](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Dynamic Programming
 |  |
