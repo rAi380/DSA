@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0491-non-decreasing-subsequences](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0491-non-decreasing-subsequences) |
+| [0503-next-greater-element-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0503-next-greater-element-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0316-remove-duplicate-letters](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0316-remove-duplicate-letters) |
+| [0503-next-greater-element-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0316-remove-duplicate-letters) |
+| [0503-next-greater-element-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0739-daily-temperatures) |
 ## Divide and Conquer
 |  |
