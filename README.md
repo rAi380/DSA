@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0216-combination-sum-iii) |
+| [0240-search-a-2d-matrix-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0377-combination-sum-iv) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0240-search-a-2d-matrix-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0875-koko-eating-bananas](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0240-search-a-2d-matrix-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -416,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0200-number-of-islands) |
+| [0240-search-a-2d-matrix-ii](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/rAi380/https-github.com-rAi380-DSA/tree/master/0994-rotting-oranges) |
