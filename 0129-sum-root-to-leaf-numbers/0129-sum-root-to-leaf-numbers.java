@@ -14,22 +14,21 @@
  * }
  */
 class Solution {
-    int sum = 0;
-    public int sumNumbers(TreeNode root) {
-        sum = 0;
-        solve(root,0);
-        return sum;
-    }
-    public void solve(TreeNode root,int num){
+    static int sum = 0;
+    public static int solve(TreeNode root,int num){
         if(root==null){
-            return;
+            return 0;
         }
-        num = num * 10 + root.val;
+        num = num*10 + root.val;
         if(root.left==null && root.right==null){
             sum+=num;
-            return;
         }
-        solve(root.left,num);
-        solve(root.right,num);
+        int left = solve(root.left,num);
+        int right = solve(root.right,num);
+        return sum;
+    }
+    public int sumNumbers(TreeNode root) {
+        sum = 0;
+        return solve(root,0);
     }
 }
